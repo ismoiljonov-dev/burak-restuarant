@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container-dishes {
+  width: 100%;
+  padding: 70px 40px;
+  background: #f8f8f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: auto;
+}
+
+.container-dishes h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.container-dishes h1::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: #ff7b00;
+  border-radius: 20px;
+  position: absolute;
+  left: 50%;
+  bottom: -12px;
+  transform: translateX(-50%);
+}
+
+.dishes-grid {
+  width: max-content;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 30px;
+  padding-bottom: 20px;
+}
+
+.dishes-grid::-webkit-scrollbar {
+  height: 8px;
+}
+
+.dishes-grid::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+  border-radius: 20px;
+}
+
+.dish-card {
+  width: 310px;
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  flex-shrink: 0;
+  cursor: pointer;
+  position: relative;
+  transition: 0.4s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.dish-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.14);
+}
+
+.dish-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.dish-card:hover .dish-image {
+  transform: scale(1.08);
+}
+
+.dish-name {
+  width: 100%;
+  padding: 22px 16px;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  background: white;
+}
+
+@media (max-width: 768px) {
+  .container-dishes {
+    padding: 50px 20px;
+  }
+
+  .dish-card {
+    width: 260px;
+  }
+
+  .dish-image {
+    height: 320px;
+  }
+
+  .dish-name {
+    font-size: 1.1rem;
+  }
+}

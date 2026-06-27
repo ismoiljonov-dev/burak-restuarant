@@ -1,0 +1,76 @@
+.brands-section {
+  width: 100%;
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, #0d1518 0%, #111920 100%);
+}
+
+.brands-section h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  color: #e3c08d;
+  margin-bottom: 56px;
+  text-align: center;
+}
+
+.brands-grid {
+  width: 100%;
+  max-width: 1290px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(20px, 4vw, 48px);
+}
+
+.brand-card {
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.08);
+  background: #11161a;
+  cursor: pointer;
+  transition: box-shadow 0.35s ease;
+}
+
+.brand-card:hover {
+  box-shadow: 0 0 40px rgba(227, 192, 141, 0.25);
+}
+
+.brand-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.brand-card:hover img {
+  transform: scale(1.06);
+}
+
+.brand-card figcaption {
+  padding: 16px;
+  text-align: center;
+  color: #e3c08d;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+}
+
+@media (max-width: 1024px) {
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .brands-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-card img {
+    height: 260px;
+  }
+}

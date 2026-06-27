@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container-navbar {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.container-navbar header {
+  width: 100%;
+  min-height: 280px;
+  height: clamp(200px, 35vw, 400px);
+  background-image: url("../../assets/banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+nav {
+  max-width: 1300px;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.nav-logo {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.nav-logo:hover {
+  transform: scale(1.05);
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 4vw, 60px);
+}
+
+.navLinks ul {
+  display: flex;
+  list-style: none;
+  gap: clamp(16px, 3vw, 40px);
+  color: white;
+  cursor: pointer;
+}
+
+.navLinks ul li {
+  transition: color 0.2s, transform 0.2s;
+}
+
+.navLinks ul li:hover {
+  color: #d7b586;
+  transform: translateY(-2px);
+}
+
+.cart-btn {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s;
+}
+
+.cart-btn:hover {
+  transform: scale(1.1);
+}
+
+.cart-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  background: #e53935;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  animation: popIn 0.3s ease;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.login {
+  width: 90px;
+  height: 38px;
+  border-radius: 6px;
+  color: white;
+  background: #3776cc;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.login:hover {
+  background: #2d63ad;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  nav {
+    padding: 0 16px;
+    height: 60px;
+  }
+
+  .navLinks ul {
+    display: none;
+  }
+
+  .login {
+    width: 72px;
+    height: 34px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container-navbar header {
+    min-height: 180px;
+  }
+}

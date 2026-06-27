@@ -1,0 +1,264 @@
+.menu-container {
+
+  width: 100%;
+
+  padding: 40px 24px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+
+  margin: 0 auto;
+
+  animation: fadeInUp 0.6s ease both;
+
+}
+
+
+
+.menu-container h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+
+  color: #343434;
+
+}
+
+
+
+.menu-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: clamp(16px, 2.5vw, 32px);
+
+  align-items: stretch;
+
+  justify-items: center;
+
+  margin-top: 42px;
+
+  margin-bottom: 80px;
+
+  width: 100%;
+
+  max-width: 1300px;
+
+}
+
+
+
+.menu-card {
+
+  width: 100%;
+
+  max-width: 290px;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  position: relative;
+
+  overflow: hidden;
+
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+
+  cursor: pointer;
+
+  animation: fadeInUp 0.5s ease both;
+
+}
+
+
+
+.menu-card:nth-child(1) {
+
+  animation-delay: 0.05s;
+
+}
+
+.menu-card:nth-child(2) {
+
+  animation-delay: 0.12s;
+
+}
+
+.menu-card:nth-child(3) {
+
+  animation-delay: 0.19s;
+
+}
+
+.menu-card:nth-child(4) {
+
+  animation-delay: 0.26s;
+
+}
+
+
+
+.menu-card:hover {
+
+  transform: translateY(-8px);
+
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+
+}
+
+
+
+.menu-card img {
+
+  width: 100%;
+
+  height: 260px;
+
+  object-fit: cover;
+
+  transition: transform 0.45s ease;
+
+}
+
+
+
+.menu-card:hover img {
+
+  transform: scale(1.06);
+
+}
+
+
+
+.size {
+
+  position: absolute;
+
+  top: 10px;
+
+  left: 10px;
+
+  z-index: 10;
+
+  background: #f19737;
+
+  color: white;
+
+  padding: 5px 10px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+}
+
+
+
+.menu-detial {
+
+  display: flex;
+
+  width: 100%;
+
+  min-height: 50px;
+
+  background: #fafbfb;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 16px;
+
+  gap: 8px;
+
+}
+
+
+
+.menu-detial p {
+
+  font-weight: 500;
+
+  font-size: 13px;
+
+  flex: 1;
+
+  min-width: 0;
+
+}
+
+
+
+.menu-detial img {
+
+  width: 20px;
+
+  height: 20px;
+
+}
+
+
+
+.menu-detial b {
+
+  font-weight: 700;
+
+  font-size: 12px;
+
+  color: #d7b586;
+
+}
+
+
+
+.menu-view {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 4px;
+
+  flex-shrink: 0;
+
+}
+
+
+
+@media (max-width: 1100px) {
+
+  .menu-grid {
+
+    grid-template-columns: repeat(2, 1fr);
+
+  }
+
+}
+
+
+
+@media (max-width: 600px) {
+
+  .menu-grid {
+
+    grid-template-columns: 1fr;
+
+    margin-bottom: 40px;
+
+  }
+
+}
+

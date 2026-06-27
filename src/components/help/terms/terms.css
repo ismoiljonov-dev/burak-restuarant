@@ -1,0 +1,31 @@
+.terms-box {
+  width: 100%;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.term-item {
+  padding: 22px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+  border-bottom: 1px solid #e6e6e6;
+  transition: background 0.25s ease;
+}
+
+.term-item:hover {
+  background: #fafafa;
+}
+
+.term-item:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .term-item {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}
